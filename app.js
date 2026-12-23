@@ -1,5 +1,5 @@
 const $=s=>document.querySelector(s),main=$('#main'),PHONE='919899635616';
-const src=k=>`images/${k}.jpg`;
+const src=k=>`./images/${k}.jpg`;
 const img=(k,cls='')=>`<img class="${cls}" src="${src(k)}" alt="${PHOTOS[k][1]}">`;
 const tabs=(list,on)=>`<div class="tabs" role="tablist">${list.map(t=>`<button role="tab" data-tab="${t}" aria-selected="${t===on}">${t}</button>`).join('')}</div>`;
 const card=c=>`<a class="course" href="#course/${c.id}" style="--c:${GROUPS[c.group]}">${img(c.photo)}<div><small>${c.group}</small><h3>${c.name}</h3><span>${c.dur}*</span><span>${c.elig}</span><em>View details</em></div></a>`;
